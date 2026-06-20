@@ -185,6 +185,84 @@ Follow these examples in order to build understanding progressively:
 
 ---
 
+### 10. **AoT Agent** - Atom of Thought Planning
+`aot-agent/`
+
+**What you'll learn:**
+- LLM-only planning (no execution by the LLM)
+- Atomic operation decomposition
+- Plan validation before execution
+- Deterministic execution of validated plans
+
+**Key concepts**: Planning vs execution separation, atomic operations, dependency graphs, plan validation
+
+---
+
+### 11. **Error Handling** - Robust Agent Patterns
+`error-handling/`
+
+**What you'll learn:**
+- Standardized error taxonomy (ValidationError, LLMCallError, ToolExecutionError, AgentWorkflowError)
+- Retry with exponential backoff and jitter
+- Fallback strategies and graceful degradation
+- User-friendly error messages with correlation IDs
+
+**Key concepts**: Error classification, recovery strategies, degraded mode, observability
+
+---
+
+### 12. **Tree of Thought** - Competing Hypotheses
+`tree-of-thought/`
+
+**What you'll learn:**
+- Branch → Score → Prune → Conclude pattern
+- Building competing hypotheses
+- Independent scoring and winner selection
+- Understanding what gets lost when branches are discarded
+
+**Key concepts**: Hypothesis generation, independent evaluation, pruning, single-winner reasoning
+
+---
+
+### 13. **Graph of Thought** - Multi-Strand Reasoning
+`graph-of-thought/`
+
+**What you'll learn:**
+- Multi-parent graph structure for reasoning
+- Contrast, refine, and aggregate operations
+- Rescuing weak hypotheses instead of discarding
+- Richer analysis through preserved perspectives
+
+**Key concepts**: Graph-based reasoning, contradiction analysis, synthesis, perspective preservation
+
+---
+
+### 14. **Chain of Thought** - Structured Sequential Reasoning
+`chain-of-thought/`
+
+**What you'll learn:**
+- 5-phase structured reasoning (Facts → Red Flags → Legitimacy → Policy → Decision)
+- Preventing early bias through forced phases
+- Balancing competing perspectives (fraud vs legitimacy)
+- Policy-constrained decision making
+
+**Key concepts**: Sequential reasoning, bias prevention, structured analysis, decision frameworks
+
+---
+
+### 15. **Tool Routing with Embeddings** - Smart Tool Selection
+`tool-routing-embeddings/`
+
+**What you'll learn:**
+- Embedding-based tool pre-filtering ("RAG for tools")
+- Exemplar phrases for semantic matching
+- Top-k tool selection with cosine similarity
+- Tool pinning for always-available tools
+
+**Key concepts**: Embeddings, semantic similarity, tool routing, retrieval-augmented tool selection
+
+---
+
 ## Documentation Structure
 
 Each example folder contains:
@@ -222,6 +300,12 @@ AI Agent = LLM + System Prompt + Tools + Memory + Reasoning Pattern
 6. simple-agent   → Tool use (function calling)
 7. memory-agent   → Persistent state
 8. react-agent    → Strategic reasoning + tool use
+9. aot-agent      → Planning + validation + execution
+10. error-handling  → Robust error recovery
+11. tree-of-thought → Competing hypotheses (prune)
+12. graph-of-thought → Multi-strand reasoning (preserve)
+13. chain-of-thought → Sequential structured reasoning
+14. tool-routing    → Embedding-based tool selection
 ```
 
 ### Architecture Patterns
@@ -302,6 +386,18 @@ ai-agents/
 │   ├── react-agent.py
 │   ├── CODE.md
 │   └── CONCEPT.md
+├── aot-agent/
+│   └── aot-agent.py
+├── error-handling/
+│   └── error-handling.py
+├── tree-of-thought/
+│   └── tree-of-thought.py
+├── graph-of-thought/
+│   └── graph-of-thought.py
+├── chain-of-thought/
+│   └── chain-of-thought.py
+├── tool-routing-embeddings/
+│   └── tool-routing-embeddings.py
 ├── helper/
 │   └── prompt_debugger.py
 ├── models/                             ← Place your GGUF models here

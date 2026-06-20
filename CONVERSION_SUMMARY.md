@@ -41,7 +41,25 @@ Successfully converted the entire AI Agents From Scratch codebase from Node.js t
 9. **react-agent/** - ReAct pattern
    - `react-agent.py` ✅
 
-10. **helper/** - Utilities
+10. **aot-agent/** - Atom of Thought (AoT) planning
+   - `aot-agent.py` ✅
+
+11. **error-handling/** - Comprehensive error handling patterns
+   - `error-handling.py` ✅
+
+12. **tree-of-thought/** - Tree of Thought (ToT) reasoning
+   - `tree-of-thought.py` ✅
+
+13. **graph-of-thought/** - Graph of Thought (GoT) reasoning
+   - `graph-of-thought.py` ✅
+
+14. **chain-of-thought/** - Chain of Thought (CoT) reasoning
+   - `chain-of-thought.py` ✅
+
+15. **tool-routing-embeddings/** - Tool routing with embeddings
+   - `tool-routing-embeddings.py` ✅
+
+16. **helper/** - Utilities
     - `prompt_debugger.py` ✅
 
 ## Key Technical Changes
@@ -143,6 +161,6 @@ For issues specific to:
 
 ---
 
-**Conversion Date**: 2025-10-29
+**Conversion Date**: 2025-10-29 (examples 1-9), 2026-06-20 (examples 10-15)
 **Converted By**: AI Assistant
-**Status**: ✅ Complete and ready for use
+**Status**: ✅ Complete and ready for use (all 15 examples)
